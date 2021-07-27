@@ -66,6 +66,10 @@ people:
     role: cosuper
   - name: person_3
     role: phd
+
+publications:
+  - publication_1 # id for each publication, add or remove lines as needed.
+  - publication_2 
     
 last-updated: 2015-05-05 # last time this file was changed in ISO 8601 format. Use day of creation for initial date.
 active: true # true if ongoing, false if completed.
