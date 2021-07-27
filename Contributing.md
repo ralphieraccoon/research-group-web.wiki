@@ -76,7 +76,7 @@ layout: project # don't remove this line.
 # markdown content starts here.  
 ```
 
-After this so-called "front matter", you can add details about your project using [markdown](https://www.markdownguide.org/) syntax. If you wish to store images locally, you can use the `img/projects` folder and use markdown to embed the image with the `img/projects/your_image_name.extension` url. We do not recommend hosting videos directly on this site, GitHub has a small individual file size limit so they would have to be heavily compressed, especially if they are longer than 2-3 minutes. You can embed YouTube videos in markdown files like this:
+After this so-called "front matter", you can add details about your project using [markdown](https://www.markdownguide.org/) syntax. If you wish to store images locally, you can use the `img/projects/` folder, create a subfolder `project_name` and use markdown to embed the image with the `img/projects/project_name/image_name.extension` url. We do not recommend hosting videos directly on this site, GitHub has a small individual file size limit so they would have to be heavily compressed, especially if they are longer than 2-3 minutes. You can embed YouTube videos in markdown files like this:
 
 ```html
 <iframe width="560" height="315" src="https://www.youtube.com/embed/your_unique_video_id" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
